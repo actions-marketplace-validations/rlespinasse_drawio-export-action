@@ -15,7 +15,7 @@ jobs:
       group: drawio-export-action-unit-testing-${{ github.ref }}
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
@@ -42,7 +42,7 @@ jobs:
       group: drawio-export-action-os-testing-${{ github.ref }}
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - name: Verify // it's a force-push commit on a push event?
         run: echo "::notice ::This is a force-push commit, some tests are deactivated because of it."
@@ -126,7 +126,7 @@ jobs:
       group: drawio-export-action-os-testing-with-full-clone-${{ github.ref }}
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
 
@@ -181,7 +181,7 @@ jobs:
     concurrency:
       group: drawio-export-action-release-${{ github.ref }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - name: Release this GitHub Action
         uses: rlespinasse/release-that@v1
         with:
